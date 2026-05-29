@@ -4,7 +4,11 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 import org.springframework.http.HttpStatus;
-
+/**
+ * Handles exception global level
+ * @author sthipe
+ *
+ */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

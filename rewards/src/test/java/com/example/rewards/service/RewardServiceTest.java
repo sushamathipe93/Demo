@@ -25,6 +25,9 @@ class RewardServiceTest {
     @InjectMocks
     private RewardService service;
 
+    /**
+     * Test calculate points
+     */
     @Test
     void testCalculatePoints() {
         assertEquals(90, service.calculatePoints(120));
@@ -32,6 +35,9 @@ class RewardServiceTest {
         assertEquals(0, service.calculatePoints(40));
     }
 
+    /**
+     * Test negative amount
+     */
     @Test
     void testNegativeAmount() {
 

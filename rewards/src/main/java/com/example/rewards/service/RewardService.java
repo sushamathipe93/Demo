@@ -16,6 +16,11 @@ import com.example.rewards.model.RewardResponse;
 import com.example.rewards.model.Transaction;
 import com.example.rewards.repository.TransactionRepository;
 
+/**
+ * Reward Service calculate for each user
+ * @author sthipe
+ *
+ */
 @Service
 public class RewardService {
 
@@ -77,6 +82,11 @@ public class RewardService {
 		return responseList;
 	}
 
+	/**
+	 * calculate Points for user amount
+	 * @param amount
+	 * @return
+	 */
 	int calculatePoints(double amount) {
 		int points = 0;
 

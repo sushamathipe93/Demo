@@ -25,17 +25,12 @@ public class RewardController {
 		this.rewardService = rewardService;
 	}
 
-	@GetMapping("/hello")
-	public String welcome() {
-		return "Welcome";
-	}
 
-	/*
-	 * @PostMapping public List<RewardResponse> getRewards(@RequestBody
-	 * List<Transaction> transactions) { return
-	 * rewardService.calculateRewards(transactions); }
+	/**
+	 * Get rewards
+	 * @param transactions
+	 * @return
 	 */
-
 	@PostMapping
 	public ResponseEntity<?> getRewards(@RequestBody List<Transaction> transactions) {
 		try {
